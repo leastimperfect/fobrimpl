@@ -1,0 +1,4 @@
+:HL["/fobrimpl/_next/static/chunks/410m2uptubu0w.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"kg0iivXrpMTHYoHM0q6xt","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
