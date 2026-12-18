@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://thefortune.co.in/sitemap.xml
